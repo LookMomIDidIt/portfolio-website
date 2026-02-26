@@ -1,0 +1,501 @@
+h1 {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lilita One', sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00adb5;
+}
+
+/* CENTER ALL SECTIONS */
+section {
+    padding: 100px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* PROJECTS SECTION */
+#projects {
+    background-color: #181818;
+}
+
+.project-card {
+    background-color: #222;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    background-color: #2a2a2a;
+}
+
+/* TEXT */
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-weight: normal;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 8px 15px;
+    background-color: #222;
+    border-radius: 20px;
+}
+
+/* CONTACT */
+.contact-info p {
+    margin: 10px 0;
+    color: #ccc;
+}
+
+/* FONT */
+@font-face {
+    font-family: 'Lilita One';
+    src: url('./assets/fonts/LilitaOne-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* SKILLS */
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skills-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 18px;
+    background-color: #222;
+    border-radius: 30px;
+}
+
+.skills-list img {
+    width: 24px;
+    height: 24px;
+}
+
+/* =========================
+   P5 SKETCH FULL WIDTH FIX
+========================= */
+
+.project-card iframe {
+    width: 100%;
+    height: 500px;
+    border-radius: 12px;
+    display: block;
+}
+
+/* DIGITAL ART GRID */
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.art-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.art-img:hover {
+    transform: scale(1.05);
+}
+
+/* LIGHTBOX */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 3000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-content {
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.close {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* BUTTON */
+.project-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #00adb5;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.project-button:hover {
+    background: #00949b;
+}
+
+/* =========================
+   YESSIR PAGE
+========================= */
+
+.yessir-hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(180deg, #000 0%, #111 100%);
+}
+
+.yessir-hero h1 {
+    font-size: 56px;
+    margin-bottom: 10px;
+}
+
+.yessir-hero h2 {
+    color: #00adb5;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    font-size: 18px;
+    color: #ccc;
+}
+
+.yessir-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #00adb5;
+    color: black;
+}
+
+.btn-primary:hover {
+    background-color: #00c9d2;
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    border: 2px solid #00adb5;
+    color: #00adb5;
+}
+
+.btn-secondary:hover {
+    background-color: #00adb5;
+    color: black;
+}
+/* =========================
+   YESSIR SCROLL HERO CLEAN
+========================= */
+.yessir-hero {
+    position: fixed;
+    inset: 0;
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(180deg, #000 0%, #111 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    z-index: 1;
+    padding: 0;
+    margin: 0;
+    max-width: none;
+
+    pointer-events: none; /* FIX: allows links below to be clickable */
+}
+/* Ensure scrolling content is above hero */
+.yessir-hero + section {
+    margin-top: 100vh;
+    position: relative;
+    z-index: 5;
+}
+
+/* Hero Logo */
+.hero-logo {
+    width: 260px;
+    max-width: 75%;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* Hero Text */
+.hero-text {
+    margin-bottom: 15px;
+}
+
+/* Bottom Hero Image */
+.hero-subimage {
+    width: 220px;
+    max-width: 60%;
+    margin-top: 15px;
+    display: block;
+}
+/* =========================
+   YELLOW HIGHLIGHT SECTIONS
+========================= */
+
+#overview,
+#core-concept {
+    color: #ffd84d; /* main yellow text */
+}
+
+#overview h2,
+#core-concept h2 {
+    color: #ffcc00; /* brighter heading yellow */
+}
+/* =========================
+   HEALTH BAR CONCEPTS
+========================= */
+
+#health-indicator {
+    margin-top: 40px;
+}
+
+.health-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.health-item {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.health-item:hover {
+    transform: translateY(-5px);
+    background: #262626;
+}
+
+.health-item img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.health-item p {
+    margin: 0;
+    font-size: 14px;
+}
+/* =========================
+   FEATURED MECHANICS GRID
+========================= */
+
+#featured-mechanics {
+    margin-top: 60px;
+}
+
+.mechanics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.mechanic-item {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.mechanic-item:hover {
+    transform: translateY(-5px);
+    background: #262626;
+}
+
+.mechanic-item img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.mechanic-item p {
+    margin: 0;
+    font-size: 14px;
+}
+/* =========================
+   UI LAYOUT DIAGRAMS GRID
+========================= */
+
+#ui-layouts {
+    margin-top: 60px;
+}
+
+.ui-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.ui-item {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.ui-item:hover {
+    transform: translateY(-5px);
+    background: #262626;
+}
+
+.ui-item img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.ui-item p {
+    margin: 0;
+    font-size: 14px;
+}
+/* =========================
+   CHARACTER / NPC / BOSS GRID
+========================= */
+
+#playable-characters,
+#npcs,
+#bosses {
+    margin-top: 60px;
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.character-item {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.character-item:hover {
+    transform: translateY(-5px);
+    background: #262626;
+}
+
+.character-item img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.character-item p {
+    margin: 0;
+    font-size: 14px;
+}
+.prototype-link {
+    color: #00adb5;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.prototype-link:hover {
+    color: #00c9d2;
+    text-decoration: underline;
+}
