@@ -499,3 +499,18 @@ li {
     color: #00c9d2;
     text-decoration: underline;
 }
+.video-embed-box {
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    margin: 25px auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #000;
+}
+.video-embed-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
